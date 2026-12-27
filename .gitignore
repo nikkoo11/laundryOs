@@ -1,0 +1,12 @@
+__pycache__/
+*.sqlite3*
+.venv/
+.env
+.env.*
+*.db
+*.db-*
+*.sqlite
+*.py[cod]
+.vscode/
+verify.py
+prototype-original.html
